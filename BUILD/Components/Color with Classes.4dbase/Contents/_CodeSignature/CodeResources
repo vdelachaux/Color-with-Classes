@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/InfoPlist.strings</key>
 		<data>
-		+9QbbzxN+VBzfSMin5ReGvud8Ns=
+		TxRupnfFZVPhVyFbUXVr7W6p3Zw=
 		</data>
 		<key>Resources/color-matching-constants.xlf</key>
 		<data>
@@ -32,14 +32,14 @@
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>Color-with-Classes.4DZ</key>
+		<key>Color with Classes.4DZ</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			7qDW963Elhf/BUc9EEFKgkVQJug=
+			yd+ZLrBJCfjeuj9yl2rFP+2nQ2w=
 			</data>
 			<key>requirement</key>
-			<string>identifier "Color-with-Classes.4DZ" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: Vincent de Lachaux (99U8H5L528)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
+			<string>identifier "Color with Classes.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
 		</dict>
 		<key>Documentation/Classes/bmp.md</key>
 		<dict>
@@ -78,22 +78,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			i+cEpDyY6yk5c+pLuxC74q/8+/E=
+			XE3jOsRb7wIA+V9Yu6ovIJgqQFk=
 			</data>
 			<key>hash2</key>
 			<data>
-			nZ2vFcapqsUzXiOiRRodpSg6t93+A7CKx5Rk25sLVvo=
+			XbK6uiHLGdWTeCyBp2lx/GH0fw7FMF3oNTMf6exx7RY=
 			</data>
 		</dict>
 		<key>Resources/InfoPlist.strings</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			+9QbbzxN+VBzfSMin5ReGvud8Ns=
+			TxRupnfFZVPhVyFbUXVr7W6p3Zw=
 			</data>
 			<key>hash2</key>
 			<data>
-			d7K3frDD/GYLxdHlUhzIzbx3JQNyIV+mSICkXZgN1zs=
+			YVBBG4/jc6Mot94XXtjahxJi/LCR3oXdySqQRt7+Aps=
 			</data>
 		</dict>
 		<key>Resources/color-matching-constants.xlf</key>

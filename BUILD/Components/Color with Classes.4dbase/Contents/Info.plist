@@ -4,22 +4,19 @@
 
   <dict>
     <key>NSHumanReadableCopyright</key>
-    <string/>
+    <string>©vdl 2021-2026</string>
     <key>CFBundleVersion</key>
-    <string/>
+    <string>319</string>
     <key>CFBundleDisplayName</key>
-    <string>Color-with-Classes</string>
+    <string>color-with-classes</string>
     <key>CFBundleShortVersionString</key>
-    <string/>
+    <string>21.2</string>
     <key>CFBundleGetInfoString</key>
     <string>21.2</string>
     <key>CFBundleLongVersionString</key>
-    <string>21.2 (317)</string>
+    <string>21.2 (318)</string>
     <key>CFBundleName</key>
-    <string>Color-with-Classes</string>
-    <key>CFBundlePackageType</key>
-    <string>BNDL</string>
+    <string>Color with Classes</string>
   </dict>
-
 
 </plist>

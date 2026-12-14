@@ -5,6 +5,11 @@
 			"color"
 		]
 	},
+	"DEV": {
+		"methods": [
+			"UPDATE BUILD SETTINGS"
+		]
+	},
 	"forms": {
 		"forms": [
 			"COLOR_HSL",

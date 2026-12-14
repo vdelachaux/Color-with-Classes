@@ -16,3 +16,5 @@ Libraries/lib4d-arm64.dylib
 Project/Sources/dependencies.json
 /Components
 Project/Trash
+Settings/buildApp.4DSettings
+buildApp.xml
